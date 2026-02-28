@@ -1,0 +1,43 @@
+# Relatório de Testes
+
+## Item 01 — Botão "Inscreva-se" não funciona
+
+Tipo: Correção
+Classificação: Utilidade
+Prioridade: Alta
+
+Descrição:
+Ao clicar no botão "Inscreva-se" na página principal, nenhuma ação acontece.
+
+---
+
+## Item 02 — Botões "Saiba mais" não funcionam
+
+Tipo: Correção
+Classificação: Utilidade
+Prioridade: Alta
+
+Descrição:
+Os botões "Saiba mais" não redirecionam o usuário para nenhuma página.
+
+---
+
+## Item 03 — Textos ilegíveis
+
+Tipo: Correção
+Classificação: Usabilidade
+Prioridade: Alta
+
+Descrição:
+Os títulos e descrições apresentam problemas de leitura.
+
+---
+
+## Item 04 — Rodapé desalinhado
+
+Tipo: Melhoria
+Classificação: Desejabilidade
+Prioridade: Baixa
+
+Descrição:
+O rodapé está visualmente desalinhado em relação ao restante da página.
